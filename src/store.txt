@@ -1,0 +1,8 @@
+Stopwatch record at 5.234 seconds
+Stopwatch record at 2.129 seconds
+Countdown finished: 15 seconds
+Stopwatch record: 10.806 seconds
+Stopwatch record: 6 seconds
+Alarm set to 08:08
+Alarm set to 08:13
+Alarm set to 08:14
